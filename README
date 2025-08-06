@@ -1,0 +1,16 @@
+This project is a tribute to old collectible cards.
+The shader is specifically for Unity 6, Android (URP)
+
+what I have gathered so far as features of the actual material of the cards:
+- foil layer (holo?)
+- some kind of holographic layer with irridescent effects
+- potentially effecting parts with irridescence
+- the card would have different layers. for example : background, frame, frame extra detail?, character or others you think
+- perhaps layers shoudl have blend modes?
+- any other idea you have is welcome!
+- character popping out, but no pancake-like parallax!
+- character doesnt have to show above the outside of the card
+
+essentially I want o give back the feeling of this ... almost like a "taste" what you felt when you looked at the collectible cards.
+you will need to research and understand the different patterns, elements, behaviours of this complex shader.
+the above list is just ideas.. you dont need to strictly foloow it..just inspiration
